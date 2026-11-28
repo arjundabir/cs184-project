@@ -1,0 +1,328 @@
+entrez,symbol,n_records,species,in_network
+91,ACVR1B,1,Mus musculus,True
+133,ADM,1,Rattus norvegicus,True
+135,ADORA2A,1,Mus musculus,True
+150,ADRA2A,1,Mus musculus,True
+152,ADRA2C,1,Mus musculus,True
+153,ADRB1,1,Rattus norvegicus,True
+154,ADRB2,2,"Mus musculus, Rattus norvegicus",True
+165,AEBP1,1,Mus musculus,True
+183,AGT,1,Rattus norvegicus,True
+185,AGTR1,1,Mus musculus,True
+196,AHR,1,Mus musculus,True
+207,AKT1,1,Mus musculus,True
+240,ALOX5,1,Mus musculus,True
+284,ANGPT1,1,Mus musculus,True
+290,ANPEP,1,Mus musculus,True
+301,ANXA1,1,Mus musculus,True
+325,APCS,1,Sus scrofa domesticus,True
+360,AQP3,1,Mus musculus,True
+367,AR,1,Mus musculus,True
+392,ARHGAP1,1,Mus musculus,True
+405,ARNT,2,Mus musculus,True
+409,ARRB2,1,Mus musculus,True
+634,CEACAM1,1,Mus musculus,True
+654,BMP6,1,Mus musculus,True
+660,BMX,1,Mus musculus,True
+667,DST,1,Mus musculus,True
+701,BUB1B,1,Mus musculus,True
+712,C1QA ,1,Mus musculus,True
+718,C3,2,"Mus musculus, Rattus norvegicus",True
+727,C5,2,Rattus norvegicus,True
+728,C5AR1,1,Mus musculus,True
+767,CA8,1,Mus musculus,True
+797,CALCB,1,Mus musculus,True
+811,CALR,1,Sus scrofa domesticus,True
+831,CAST,1,Mus musculus,True
+834,CASP1,1,Mus musculus,True
+857,CAV1,1,Mus musculus,True
+928,CD9,1,Mus musculus,True
+930,CD19,1,Mus musculus,True
+960,CD44,1,Mus musculus,True
+961,CD47,1,Mus musculus,True
+977,CD151,1,Mus musculus,True
+1027,CDKN1B,1,Mus musculus,True
+1054,CEBPG,1,Mus musculus,True
+1080,CFTR,1,Mus musculus,True
+1131,CHRM3,1,Mus musculus,True
+1132,CHRM4,1,Mus musculus,True
+1277,COL1A1,1,Mus musculus,True
+1281,COL3A1,1,Mus musculus,True
+1294,COL7A1,1,Mus musculus,True
+1437,CSF2,2,"Homo sapiens, Mus musculus",True
+1499,CTNNB1,1,Mus musculus,True
+1511,CTSG,1,Mus musculus,True
+1756,DMD,1,Mus musculus,True
+1839,HBEGF,1,Mus musculus,True
+1869,E2F1,1,Mus musculus,True
+1906,EDN1,2,Mus musculus,True
+1950,EGF,9,"Homo sapiens, Rattus norvegicus, Sus scrofa domesticus",True
+1956,EGFR,1,Mus musculus,True
+1958,EGR1,1,Mus musculus,True
+2022,ENG,1,Mus musculus,True
+2034,EPAS1,1,Mus musculus,True
+2035,EPB41,1,Mus musculus,True
+2056,EPO,2,"Mus musculus, Rattus norvegicus",True
+2057,EPOR,1,Rattus norvegicus,True
+2065,ERBB3,1,Sus scrofa domesticus,True
+2069,EREG,1,Mus musculus,True
+2099,ESR1,1,Mus musculus,True
+2147,F2,1,Rattus norvegicus,True
+2155,F7,1,Mus musculus,True
+2158,F9,1,Mus musculus,True
+2162,F13A1,2,"Homo sapiens, Mus musculus",True
+2185,PTK2B ,1,Mus musculus,True
+2243,FGA,1,Mus musculus,True
+2247,FGF2,5,"Homo sapiens, Mus musculus, Rattus norvegicus, Sus scrofa domesticus",True
+2252,FGF7,1,Rattus norvegicus,True
+2255,FGF10 ,2,"Homo sapiens, Rattus norvegicus",True
+2260,FGFR1,1,Mus musculus,True
+2263,FGFR2,2,Mus musculus,True
+2274,FHL2,1,Mus musculus,True
+2308,FOXO1,1,Mus musculus,True
+2309,FOXO3,1,Mus musculus,True
+2314,FLII,1,Mus musculus,True
+2316,FLNA,1,Mus musculus,True
+2331,FMOD,1,Mus musculus,True
+2335,FN1,1,Mus musculus,True
+2342,FNTB,1,Mus musculus,True
+2357,FPR1,1,Mus musculus,True
+2358,FPR2,1,Mus musculus,True
+2660,MSTN,1,Mus musculus,True
+2683,B4GALT1,1,Mus musculus,True
+2697,GJA1,3,"Homo sapiens, Mus musculus, Sus scrofa domesticus",True
+2707,GJB3,1,Mus musculus,True
+2833,CXCR3,1,Mus musculus,True
+2863,GPR39,1,Mus musculus,True
+2908,NR3C1,2,Mus musculus,True
+3036,HAS1,1,Mus musculus,True
+3067,HDC,1,Mus musculus,True
+3075,CFH,1,Rattus norvegicus,True
+3082,HGF,2,"Mus musculus, Rattus norvegicus",True
+3091,HIF1A,2,Mus musculus,True
+3123,HLA-DRB1,1,Mus musculus,True
+3161,HMMR,1,Mus musculus,True
+3162,HMOX1,1,Mus musculus,True
+3163,HMOX2,1,Mus musculus,True
+3164,NR4A1,1,Mus musculus,True
+3200,HOXA3,1,Mus musculus,True
+3232,HOXD3,1,Mus musculus,True
+3315,HSPB1,1,Mus musculus,True
+3320,HSP90AA1,1,Sus scrofa domesticus,True
+3339,HSPG2,1,Mus musculus,True
+3383,ICAM1,1,Mus musculus,True
+3458,IFNG,1,Mus musculus,True
+3479,IGF1,3,"Mus musculus, Rattus norvegicus",True
+3491,CYR61,1,Mus musculus,True
+3554,IL1R1,1,Mus musculus,True
+3557,IL1RN,1,Mus musculus,True
+3565,IL4,1,Mus musculus,True
+3567,IL5,1,Mus musculus,True
+3569,IL6,1,Mus musculus,True
+3570,IL6R,1,Mus musculus,True
+3579,CXCR2,1,Mus musculus,True
+3586,IL10,1,Mus musculus,True
+3600,IL15,1,Mus musculus,True
+3611,ILK,1,Mus musculus,True
+3620,IDO1,1,Mus musculus,True
+3624,INHBA,1,Mus musculus,True
+3627,CXCL10,1,Mus musculus,True
+3646,EIF3E,1,Mus musculus,True
+3675,ITGA3,1,Mus musculus,True
+3680,ITGA9,1,Mus musculus,True
+3684,ITGAM,1,Mus musculus,True
+3688,ITGB1,1,Mus musculus,True
+3689,ITGB2,2,"Mus musculus, Rattus norvegicus",True
+3690,ITGB3,1,Mus musculus,True
+3694,ITGB6,1,Mus musculus,True
+3725,JUN,1,Mus musculus,True
+3726,JUNB,1,Mus musculus,True
+3815,KIT,1,Mus musculus,True
+3853,KRT6A,1,Mus musculus,True
+3909,LAMA3,1,Rattus norvegicus,True
+3952,LEP,2,"Mus musculus, Rattus norvegicus",True
+3956,LGALS1,1,Mus musculus,True
+3959,LGALS3BP,1,Mus musculus,True
+3963,LGALS7,1,Mus musculus,True
+4015,LOX,1,Rattus norvegicus,True
+4026,LPP,1,Mus musculus,True
+4046,LSP1,1,Mus musculus,True
+4057,LTF ,1,Sus scrofa domesticus,True
+4060,LUM,1,Mus musculus,True
+4087,SMAD2,1,Mus musculus,True
+4088,SMAD3,1,Mus musculus,True
+4089,SMAD4,1,Mus musculus,True
+4092,SMAD7,1,Mus musculus,True
+4214,MAP3K1,1,Mus musculus,True
+4217,MAP3K5,1,Mus musculus,True
+4233,MET,1,Mus musculus,True
+4237,MFAP2,1,Mus musculus,True
+4240,MFGE8,1,Mus musculus,True
+4249,MGAT5,1,Mus musculus,True
+4282,MIF,1,Mus musculus,True
+4312,MMP1,1,Mus musculus,True
+4314,MMP3,1,Mus musculus,True
+4317,MMP8,2,"Mus musculus, Rattus norvegicus",True
+4318,MMP9,1,Mus musculus,True
+4322,MMP13,1,Mus musculus,True
+4488,MSX2,1,Mus musculus,True
+4602,MYB,1,Mus musculus,True
+4609,MYC,1,Mus musculus,True
+4615,MYD88,1,Mus musculus,True
+4763,NF1,1,Mus musculus,True
+4780,NFE2L2,1,Mus musculus,True
+4782,NFIC,1,Mus musculus,True
+4803,NGF,1,Rattus norvegicus,True
+4811,NID1,1,Mus musculus,True
+4842,NOS1,1,Mus musculus,True
+4843,NOS2,1,Mus musculus,True
+4846,NOS3,1,Mus musculus,True
+4887,NPY2R,1,Mus musculus,True
+4921,DDR2,1,Mus musculus,True
+4985,OPRD1,1,Mus musculus,True
+5029,P2RY2,1,Mus musculus,True
+5054,SERPINE1,1,Mus musculus,True
+5155,PDGFB,5,"Homo sapiens, Rattus norvegicus",True
+5228,PGF,1,Mus musculus,True
+5294,PIK3CG,1,Mus musculus,True
+5310,PKD1,1,Mus musculus,True
+5329,PLAUR,1,Mus musculus,True
+5339,PLEC,1,Mus musculus,True
+5340,PLG,1,Mus musculus,True
+5345,SERPINF2,1,Mus musculus,True
+5414,SEPT4,1,Mus musculus,True
+5453,POU3F1,1,Mus musculus,True
+5465,PPARA,1,Mus musculus,True
+5467,PPARD,1,Mus musculus,True
+5468,PPARG,1,Mus musculus,True
+5469,MED1,1,Mus musculus,True
+5578,PRKCA,1,Mus musculus,True
+5581,PRKCE,1,Mus musculus,True
+5583,PRKCH,1,Mus musculus,True
+5624,PROC,1,Rattus norvegicus,True
+5728,PTEN,1,Mus musculus,True
+5733,PTGER3,1,Mus musculus,True
+5742,PTGS1,1,Mus musculus,True
+5743,PTGS2,1,Mus musculus,True
+5747,PTK2,1,Mus musculus,True
+5754,PTK7,1,Mus musculus,True
+5879,RAC1,1,Mus musculus,True
+5880,RAC2,1,Mus musculus,True
+5894,RAF1,1,Mus musculus,True
+6280,S100A9,1,Mus musculus,True
+6347,CCL2,1,Mus musculus,True
+6361,CCL17,1,Mus musculus,True
+6373,CXCL11,1,Mus musculus,True
+6376,CX3CL1,1,Mus musculus,True
+6382,SDC1,1,Mus musculus,True
+6385,SDC4,1,Mus musculus,True
+6401,SELE,1,Mus musculus,True
+6402,SELL,1,Mus musculus,True
+6403,SELP,1,Mus musculus,True
+6478,SIAH2,1,Mus musculus,True
+6533,SLC6A6,1,Mus musculus,True
+6556,SLC11A1,1,Mus musculus,True
+6590,SLPI,1,Mus musculus,True
+6591,SNAI2,1,Mus musculus,True
+6647,SOD1,1,Mus musculus,True
+6678,SPARC,1,Mus musculus,True
+6688,SPI1,2,Mus musculus,True
+6696,SPP1,1,Mus musculus,True
+6774,STAT3,1,Mus musculus,True
+6885,MAP3K7,1,Mus musculus,True
+6929,TCF3,1,Mus musculus,True
+7015,TERT,1,Mus musculus,True
+7039,TGFA,1,Mus musculus,True
+7040,TGFB1,3,"Mus musculus, Rattus norvegicus",True
+7042,TGFB2,1,Rattus norvegicus,True
+7043,TGFB3,4,"Homo sapiens, Mus musculus, Rattus norvegicus",True
+7048,TGFBR2,2,"Mus musculus, Rattus norvegicus",True
+7051,TGM1,1,Mus musculus,True
+7056,THBD,2,Mus musculus,True
+7057,THBS1,1,Mus musculus,True
+7058,THBS2,1,Mus musculus,True
+7067,THRA,1,Mus musculus,True
+7068,THRB,1,Mus musculus,True
+7070,THY1,1,Mus musculus,True
+7071,KLF10,2,Mus musculus,True
+7076,TIMP1,1,Mus musculus,True
+7097,TLR2,1,Mus musculus,True
+7099,TLR4,1,Mus musculus,True
+7114,TMSB4X,1,Rattus norvegicus,True
+7123,CLEC3B ,1,Mus musculus,True
+7124,TNF,1,Mus musculus,True
+7132,TNFRSF1A,1,Mus musculus,True
+7148,TNXB,1,Mus musculus,True
+7157,TP53,1,Mus musculus,True
+7170,TPM3,1,Mus musculus,True
+7225,TRPC6,1,Mus musculus,True
+7248,TSC1,1,Mus musculus,True
+7409,VAV1,1,Mus musculus,True
+7422,VEGFA,5,"Homo sapiens, Mus musculus, Rattus norvegicus",True
+7431,VIM,1,Mus musculus,True
+7448,VTN,2,"Mus musculus, Sus scrofa domesticus",True
+8202,NCOA3,1,Mus musculus,True
+8404,SPARCL1,1,Mus musculus,True
+8434,RECK,1,Mus musculus,True
+8740,TNFSF14,1,Mus musculus,True
+8754,ADAM9,1,Mus musculus,True
+9021,SOCS3,1,Mus musculus,True
+9255,AIMP1,1,Mus musculus,True
+9261,MAPKAPK2,1,Mus musculus,True
+9314,KLF4,2,Mus musculus,True
+9365,KL,1,Mus musculus,True
+9370,ADIPOQ,1,Mus musculus,True
+9510,ADAMTS1,2,Mus musculus,True
+9588,PRDX6,1,Mus musculus,True
+9620,CELSR1,1,Mus musculus,True
+9902,MRC2,1,Mus musculus,True
+10085,EDIL3,1,Mus musculus,True
+10174,SORBS3,1,Mus musculus,True
+10267,RAMP1,1,Mus musculus,True
+10451,VAV3,1,Mus musculus,True
+10468,FST,1,Mus musculus,True
+10481,HOXB13,1,Mus musculus,True
+10486,CAP2,1,Mus musculus,True
+10631,POSTN,1,Mus musculus,True
+10718,NRG3,1,Sus scrofa domesticus,True
+10855,HPSE ,2,"Mus musculus, Rattus norvegicus",True
+11035,RIPK3,1,Mus musculus,True
+11054,OGFR,1,Mus musculus,True
+11096,ADAMTS5,1,Mus musculus,True
+11202,KLK8,1,Mus musculus,True
+22801,ITGA11,1,Mus musculus,True
+23054,NCOA6,1,Mus musculus,True
+23308,ICOSLG,1,Mus musculus,True
+23513,SCRIB ,1,Mus musculus,True
+23645,PPP1R15A,1,Mus musculus,True
+23705,CADM1,1,Mus musculus,True
+24145,PANX1,1,Mus musculus,True
+25833,POU2F3,1,Mus musculus,True
+25932,CLIC4,1,Mus musculus,True
+26127,FGFR1OP2,1,Mus musculus,True
+27063,ANKRD1,2,"Mus musculus, Rattus norvegicus",True
+29851,ICOS,1,Mus musculus,True
+50616,IL22,1,Mus musculus,True
+51129,ANGPTL4,1,Mus musculus,True
+51350,KRT76,1,Mus musculus,True
+51523,CXXC5,1,Mus musculus,True
+54106,TLR9,1,Mus musculus,True
+54583,EGLN1,1,Mus musculus,True
+57216,VANGL2,1,Mus musculus,True
+57822,GRHL3,1,Mus musculus,True
+58189,WFDC1,1,Mus musculus,True
+64065,PERP,1,Mus musculus,True
+64855,FAM129B,1,Mus musculus,True
+64919,BCL11B,1,Mus musculus,True
+80781,COL18A1,1,Mus musculus,True
+83481,EPPK1,1,Mus musculus,True
+83737,ITCH,1,Mus musculus,True
+83854,ANGPTL6,1,Mus musculus,True
+84417,C2orf40,1,Mus musculus,True
+90865,IL33,1,Mus musculus,True
+114548,NLRP3,1,Mus musculus,True
+135228,CD109,1,Mus musculus,True
+151516,ASPRV1,1,Mus musculus,True
+168002,DACT2,1,Mus musculus,True
+375033,PEAR1,1,Mus musculus,True
+100133941,CD24,1,Mus musculus,True
