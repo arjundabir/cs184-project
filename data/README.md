@@ -1,6 +1,6 @@
 # Data
 
-**Rule: `data/raw/` is read-only.** Files there are byte-identical copies of the original downloads (renamed only; the extracted `.xlsx`/`.txt` files are exact archive members, see `CHECKSUMS.md5`). All cleaning, ID fixes, filtering and merging happen in the preprocessing code in `src/`, which writes its outputs to `data/processed/`.
+**Rule: `data/raw/` is read-only.** Files there are byte-identical copies of the original downloads (renamed only; the extracted `.xlsx`/`.txt` files are exact archive members, see `CHECKSUMS.md5`). All cleaning, ID fixes, filtering and merging happen in `project.ipynb`, which writes its outputs to `data/processed/`.
 
 Raw files live in `data/raw/` and are **not committed** (BioGRID is ~180 MB zipped). Run `bash scripts/get_data.sh` from the repo root to fetch them; it copies matching files from `~/Downloads` if you already downloaded them in a browser, otherwise it downloads them.
 
@@ -11,7 +11,6 @@ Small derived files that `project.ipynb` loads go in `data/processed/` and **are
 | Dataset | Version | Original file | Saved as (`data/raw/...`) | Use |
 |---|---|---|---|---|
 | TiRe: Tissue Repair database, skin wound-healing genes ([tiredb.org/download](https://www.tiredb.org/download/)) | Build 2.0 | `all_species.zip` | `tire/tire_wound_healing_all_species_build2.0.zip` (+ unzipped folder) | Positive labels: 384 entries, 4 species, 330 unique human-ortholog Entrez IDs |
-| TiRe, human entries only | Build 2.0 | `human_entries.zip` | `tire/tire_wound_healing_human_entries_build2.0.zip` (+ unzipped folder) | Cross-check of the human subset |
 | BioGRID, all organisms, TAB3 ([release archive](https://downloads.thebiogrid.org/BioGRID/Release-Archive/BIOGRID-5.0.263/)) | 5.0.263 | `BIOGRID-ORGANISM-5.0.263.tab3.zip` | `biogrid/biogrid_all_organisms_tab3_v5.0.263.zip` | Archive only |
 | BioGRID, *Homo sapiens* (extracted from the archive above) | 5.0.263 | `BIOGRID-ORGANISM-Homo_sapiens-5.0.263.tab3.txt` | `biogrid/biogrid_human_tab3_v5.0.263.txt` | Protein–protein interaction network |
 | NCBI RefSeq MANE Select summary ([FTP](https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.5/)) | v1.5, GRCh38 | `MANE.GRCh38.v1.5.summary.txt.gz` | `mane/mane_grch38_v1.5_summary.txt.gz` | Maps Entrez Gene ID ↔ MANE transcript |
@@ -32,7 +31,7 @@ Small derived files that `project.ipynb` loads go in `data/processed/` and **are
 | BioGRID human TAB3 | 1,441,421 rows: physical 1,420,300, genetic 21,121 |
 | Human–human physical rows | 1,306,992 → **989,498** unique undirected non-self Entrez pairs covering **20,890** genes |
 
-Note: the TiRe HGNC column header has a double space: `"Human ortholog  HGNC ID"`. The `.xlsx` files are unzipped with `__MACOSX/` folders; ignore those.
+Note: the TiRe HGNC column header has a double space: `"Human ortholog  HGNC ID"`. The `.xlsx` file is unzipped with a `__MACOSX/` folder; ignore it.
 
 ## Processing notes (from the proposal)
 

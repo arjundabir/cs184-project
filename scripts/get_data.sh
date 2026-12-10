@@ -48,9 +48,6 @@ echo "== TiRe (Tissue Repair DB, wound-healing build 2.0) =="
 fetch "all_species.zip" \
   "https://s3-eu-west-1.amazonaws.com/tissuerepair/all_species.zip" \
   "$RAW/tire/tire_wound_healing_all_species_build2.0.zip"
-fetch "human_entries.zip" \
-  "https://s3-eu-west-1.amazonaws.com/tissuerepair/human_entries.zip" \
-  "$RAW/tire/tire_wound_healing_human_entries_build2.0.zip"
 
 echo "== BioGRID ${BIOGRID_VER} (all organisms, TAB3) =="
 fetch "BIOGRID-ORGANISM-${BIOGRID_VER}.tab3.zip" \
