@@ -2,7 +2,7 @@
 
 **Rule: `data/raw/` is read-only.** Files there are byte-identical copies of the original downloads (renamed only; the extracted `.xlsx`/`.txt` files are exact archive members, see `CHECKSUMS.md5`). All cleaning, ID fixes, filtering and merging happen in `project.ipynb`, which writes its outputs to `data/processed/`.
 
-Raw files live in `data/raw/` and are **not committed** (BioGRID is ~180 MB zipped). Run `bash scripts/get_data.sh` from the repo root to fetch them; it copies matching files from `~/Downloads` if you already downloaded them in a browser, otherwise it downloads them.
+Raw files live in `data/raw/` and are **not committed** (BioGRID is ~180 MB zipped). Run `bash src/get_data.sh` from the repo root to fetch them; it copies matching files from `~/Downloads` if you already downloaded them in a browser, otherwise it downloads them.
 
 Small derived files that `project.ipynb` loads go in `data/processed/` and **are committed**. The course caps submitted data at **5 MB total**, so keep `data/processed/` under that.
 

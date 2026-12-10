@@ -9,7 +9,7 @@ CS 184A/284A (AI in Biology and Medicine), UC Irvine, Fall 2026.
 - `project.ipynb` - the whole project: data processing, models, results and candidate genes. Runs in about 30 seconds using the saved results in `results/`.
 - `project.html` - the notebook exported with all outputs.
 - `requirements.txt` - Python packages used.
-- `scripts/get_data.sh` - downloads the raw TiRe, BioGRID and MANE files into `data/raw/`.
+- `src/get_data.sh` - downloads the raw TiRe, BioGRID and MANE files into `data/raw/`.
 - `data/README.md` - data sources, versions and the counts we checked.
 - `data/processed/tire_records.csv` - the 384 TiRe records with corrected Entrez IDs.
 - `data/processed/tire_positives.csv` - the 327 TiRe genes used as positives.

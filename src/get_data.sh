@@ -2,8 +2,8 @@
 # Fetch and organize raw datasets into data/raw/ with consistent names.
 #
 # Usage (from the repo root, on your own machine):
-#   bash scripts/get_data.sh            # use files already in ~/Downloads if present, else download
-#   bash scripts/get_data.sh --download # always download fresh copies
+#   bash src/get_data.sh            # use files already in ~/Downloads if present, else download
+#   bash src/get_data.sh --download # always download fresh copies
 #
 # Sources and versions are pinned so everyone on the team gets identical inputs.
 # Raw files are git-ignored (BioGRID alone is ~180 MB zipped). See data/README.md.

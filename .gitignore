@@ -1,4 +1,4 @@
-# Raw data (fetch with scripts/get_data.sh)
+# Raw data (fetch with src/get_data.sh)
 data/raw/*
 !data/raw/.gitkeep
 
